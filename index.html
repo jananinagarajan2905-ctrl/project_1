@@ -1,100 +1,233 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FITZONE | Fitness Club</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Globe Fitness Centre — build strength, confidence and a healthier lifestyle.">
+  <title>GLOBE FITNESS CENTRE | Build Your Strength</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="top-line"></div>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Globe Fitness Centre home">
+        <img src="images/logo.png" alt="Globe Fitness Centre logo">
+        <span class="brand-text">GLOBE <small>FITNESS CENTRE</small></span>
+      </a>
 
-            <div class="logo">
-                <img src="images/logo.png" alt="Gym Logo">
-                <span>FITZONE</span>
-            </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
 
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="trainers.html">Trainers</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-join open-join">JOIN NOW <span>↗</span></button>
+    </nav>
+  </header>
 
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-
-        <div class="hero-content">
-            <p class="tagline">WELCOME TO FITZONE FITNESS CLUB</p>
-
-            <h1>BUILD YOUR<br>
-                <span>STRONGER</span> SELF
-            </h1>
-
-            <p class="description">
-                Transform your body, strengthen your mind
-                and achieve your fitness goals with us.
-            </p>
-
-            <a href="programs.html" class="btn">EXPLORE PROGRAMS</a>
+  <main>
+    <section class="hero hero-split">
+      <div class="hero-logo-panel">
+        <div class="hero-logo-frame">
+          <img src="images/logo.png" alt="Globe Fitness Centre logo">
         </div>
+        <p class="hero-logo-caption">GLOBE FITNESS CENTRE</p>
+        <span class="hero-logo-line"></span>
+        <p class="hero-logo-sub">STRENGTH · DISCIPLINE · PERFORMANCE</p>
+      </div>
 
-    </section>
-
-    <!-- Popular Programs -->
-    <section class="program-section">
-
-        <h2>OUR POPULAR PROGRAMS</h2>
-        <p class="section-description">
-            Choose your fitness journey and start today.
-        </p>
-
-        <div class="program-container">
-
-            <div class="program-card">
-                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700"
-                     alt="Strength Training">
-                <h3>Strength Training</h3>
-                <p>Build strength and improve your fitness.</p>
-            </div>
-
-            <div class="program-card">
-                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700"
-                     alt="Personal Training">
-                <h3>Personal Training</h3>
-                <p>Get personalized workout guidance.</p>
-            </div>
-
-            <div class="program-card">
-                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700"
-                     alt="Fitness and Cardio">
-                <h3>Cardio Fitness</h3>
-                <p>Improve stamina and cardiovascular health.</p>
-            </div>
-
+      <div class="hero-message-panel">
+        <div class="hero-message-inner reveal">
+          <p class="eyebrow"><span></span> WELCOME TO GLOBE FITNESS CENTRE</p>
+          <h1>BUILD YOUR<br><em>STRENGTH.</em><br>OWN YOUR<br><strong>FUTURE.</strong></h1>
+          <p class="hero-copy">Train with purpose. Build confidence. Make every workout count. Your journey towards a stronger, healthier you starts here.</p>
+          <div class="hero-actions">
+            <button class="btn btn-red open-join">START YOUR JOURNEY <b>↗</b></button>
+            <a class="btn btn-outline" href="service.html">EXPLORE PROGRAMS</a>
+          </div>
+          <div class="hero-note"><span class="pulse-dot"></span> NO SHORTCUTS. JUST PROGRESS.</div>
         </div>
+        <div class="hero-bottom"><span>YOUR FITNESS. YOUR PACE. YOUR GLOBE.</span><span class="hero-index">01 <i>/ 05</i></span></div>
+      </div>
     </section>
 
-    <!-- Join Section -->
-    <section class="join-section">
-        <h2>YOUR FITNESS JOURNEY STARTS HERE</h2>
-        <p>Take the first step towards a healthier lifestyle.</p>
-        <a href="contact.html" class="btn">JOIN US NOW</a>
+    <section class="quick-stats container reveal">
+      <div><strong>01</strong><span>YOUR GOAL</span></div>
+      <div><strong>100<span>%</span></strong><span>COMMITMENT</span></div>
+      <div><strong>∞</strong><span>POSSIBILITIES</span></div>
+      <div class="stats-message">MAKE EVERY<br><em>REP COUNT.</em></div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 FITZONE FITNESS CLUB | All Rights Reserved</p>
-    </footer>
+    <section class="intro-section section-pad">
+      <div class="container intro-grid">
+        <div class="intro-photo reveal">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1100&q=85" alt="Modern gym training area" loading="lazy">
+          <div class="photo-stamp"><b>GF</b><span>TRAIN<br>WITH PURPOSE</span></div>
+        </div>
+        <div class="intro-copy reveal">
+          <p class="eyebrow"><span></span> WHO WE ARE</p>
+          <h2>MORE THAN A GYM.<br><em>A MINDSET.</em></h2>
+          <p>Welcome to Globe Fitness Centre — a place to challenge yourself, build healthy habits and discover what you are capable of.</p>
+          <p>Whether you are taking your first step or working towards a new personal best, make your training count in an environment built around progress.</p>
+          <a class="under-link" href="about.html">DISCOVER OUR STORY <b>↗</b></a>
+        </div>
+      </div>
+    </section>
 
+    <section class="program-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span></span> TRAIN WITH PURPOSE</p><h2>FIND YOUR <em>FOCUS.</em></h2></div>
+          <a class="under-link" href="service.html">ALL PROGRAMS <b>↗</b></a>
+        </div>
+        <div class="program-grid">
+          <article class="program-card reveal">
+            <div class="program-img"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900&q=85" alt="Strength training with weights" loading="lazy"><span>01</span></div>
+            <div class="program-info"><p>BUILD POWER</p><h3>WEIGHT TRAINING</h3><a href="service.html" aria-label="Explore weight training">↗</a></div>
+          </article>
+          <article class="program-card reveal">
+            <div class="program-img"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=900&q=85" alt="Cardio fitness workout" loading="lazy"><span>02</span></div>
+            <div class="program-info"><p>BOOST ENDURANCE</p><h3>CARDIO FITNESS</h3><a href="service.html" aria-label="Explore cardio fitness">↗</a></div>
+          </article>
+          <article class="program-card reveal">
+            <div class="program-img"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=85" alt="Personal fitness training" loading="lazy"><span>03</span></div>
+            <div class="program-info"><p>TRAIN SMARTER</p><h3>PERSONAL TRAINING</h3><a href="service.html" aria-label="Explore personal training">↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-section">
+      <div class="statement-bg"></div>
+      <div class="container statement-content reveal">
+        <p class="eyebrow"><span></span> THE GLOBE STANDARD</p>
+        <h2>DISCIPLINE<br>BUILDS <em>RESULTS.</em></h2>
+        <p>Show up. Put in the work. Come back stronger.</p>
+        <button class="btn btn-red open-join">BECOME A MEMBER <b>↗</b></button>
+      </div>
+    </section>
+
+    <section class="features-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span></span> WHY CHOOSE GLOBE</p><h2>MADE FOR YOUR <em>PROGRESS.</em></h2></div>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-item reveal"><span>01</span><div><h3>TRAINING SPACE</h3><p>A focused environment to keep you moving towards your goals.</p></div></div>
+          <div class="feature-item reveal"><span>02</span><div><h3>WORKOUT GUIDANCE</h3><p>Get support to make your training more structured and effective.</p></div></div>
+          <div class="feature-item reveal"><span>03</span><div><h3>YOUR COMMUNITY</h3><p>Stay motivated alongside people who value consistency.</p></div></div>
+          <div class="feature-item reveal"><span>04</span><div><h3>YOUR NEXT LEVEL</h3><p>Set goals, track your effort and celebrate every improvement.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span></span> INSIDE THE GYM</p><h2>FEEL THE <em>ENERGY.</em></h2></div>
+          <a class="under-link" href="gallery.html">VIEW GALLERY <b>↗</b></a>
+        </div>
+        <div class="gallery-grid reveal">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=85" alt="Gym interior" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85" alt="Strength workout" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?w=800&q=85" alt="Fitness training" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container final-cta-inner reveal">
+        <div><p class="eyebrow"><span></span> YOUR TIME IS NOW</p><h2>DON'T WAIT FOR<br><em>CHANGE. CREATE IT.</em></h2></div>
+        <button class="btn btn-light open-join">LET'S GET STARTED <b>↗</b></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="images/logo.png" alt="Globe Fitness Centre logo"><span class="brand-text">GLOBE <small>FITNESS CENTRE</small></span></a>
+        <p>Building strength, discipline and confidence — one day at a time.</p>
+      </div>
+      <div><h3>EXPLORE</h3><a href="about.html">About us</a><a href="service.html">Services</a><a href="gallery.html">Gallery</a></div>
+      <div><h3>GET STARTED</h3><a href="contact.html">Contact</a><button class="footer-join open-join">Join Globe ↗</button></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> GLOBE FITNESS CENTRE</span><span>BUILT FOR STRENGTH. DRIVEN BY YOU.</span></div>
+  </footer>
+
+  <!-- Join enquiry popup -->
+  <div class="modal" id="joinModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close popup">×</button>
+      <p class="eyebrow"><span></span> TAKE THE FIRST STEP</p>
+      <h2 id="modalTitle">LET'S BUILD<br><em>YOUR STRONGER YOU.</em></h2>
+      <p class="modal-intro">Share your details and our team can get in touch about membership and training options.</p>
+      <form id="joinForm">
+        <label for="memberName">Your name</label>
+        <input id="memberName" name="name" type="text" placeholder="Enter your name" required>
+        <label for="memberPhone">Phone number</label>
+        <input id="memberPhone" name="phone" type="tel" inputmode="tel" pattern="[0-9+\-\s]{8,15}" placeholder="Enter your phone number" required>
+        <label for="memberGoal">Your fitness goal</label>
+        <select id="memberGoal" name="goal" required>
+          <option value="">Choose your goal</option><option>Build strength</option><option>Improve fitness</option><option>Weight management</option><option>Personal training</option>
+        </select>
+        <button class="btn btn-red form-submit" type="submit">SEND ENQUIRY <b>↗</b></button>
+        <p class="form-note">Demo form: connect it to your backend or form service to receive enquiries.</p>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Thanks! Your details are ready to be connected to the gym team.</div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('show');
+      menuToggle.textContent = opened ? '×' : '☰';
+      menuToggle.setAttribute('aria-expanded', String(opened));
+      menuToggle.setAttribute('aria-label', opened ? 'Close menu' : 'Open menu');
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('show');
+      menuToggle.textContent = '☰';
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    const modal = document.getElementById('joinModal');
+    const closeModal = () => { modal.classList.remove('active'); modal.setAttribute('aria-hidden', 'true'); document.body.classList.remove('modal-open'); };
+    document.querySelectorAll('.open-join').forEach(button => button.addEventListener('click', () => {
+      modal.classList.add('active'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('modal-open');
+      setTimeout(() => document.getElementById('memberName').focus(), 150);
+    }));
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    modal.querySelectorAll('[data-close-modal]').forEach(el => el.addEventListener('click', closeModal));
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeModal(); });
+
+    document.getElementById('joinForm').addEventListener('submit', event => {
+      event.preventDefault();
+      closeModal();
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 4500);
+      event.target.reset();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(item => observer.observe(item));
+  </script>
 </body>
 </html>
